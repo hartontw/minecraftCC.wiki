@@ -1,3 +1,3 @@
 Welcome to the minecraftCC wiki!
 
-* Date
+* [Date](https://github.com/hartontw/minecraftCC/wiki/Date)
