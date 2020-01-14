@@ -1,1 +1,2 @@
-* Hosts
+Settings
+- [Hosts]()
