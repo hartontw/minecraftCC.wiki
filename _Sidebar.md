@@ -1,3 +1,3 @@
 ### Settings
-- [Hosts](Hosts)
-- [Logs](Logs)
+- [Hosts](Settings-Hosts)
+- [Logs](Settings-Logs)
